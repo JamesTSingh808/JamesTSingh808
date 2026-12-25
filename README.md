@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi all, I'm JamesTSingh808
 
-<!--
-**JamesTSingh808/JamesTSingh808** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Less talk, more commits. Computer science student.
 
-Here are some ideas to get you started:
+Good evening — Data analyst · Julia · native Swedish, learning Dutch · woodworking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**On my radar:** APIs and databases
+
+**Things I build with:** `Perl` · `C & Linux` · `Python & FastAPI` · `Python & PyTorch` · `OCaml` · `Java`
+
+**Languages:** Speaks Ukrainian
+
+**Who am I:** Computer science student · Java & Kotlin.
+
+**When I'm not coding:** Big on espresso. Will happily debate editor themes.
